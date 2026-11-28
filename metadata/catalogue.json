@@ -1,0 +1,138 @@
+{
+  "schema_version": 1,
+  "dataset": "sjonabok-data-schoensperger1524",
+  "source_url": "https://www.metmuseum.org/art/collection/search/354660",
+  "object": {
+    "objectID": 354660,
+    "isHighlight": false,
+    "accessionNumber": "29.71(1-31)",
+    "accessionYear": "1929",
+    "isPublicDomain": true,
+    "primaryImage": "https://images.metmuseum.org/CRDImages/dp/original/DP363366.jpg",
+    "primaryImageSmall": "https://images.metmuseum.org/CRDImages/dp/web-large/DP363366.jpg",
+    "additionalImages": [
+      "https://images.metmuseum.org/CRDImages/dp/original/DP363367.jpg",
+      "https://images.metmuseum.org/CRDImages/dp/original/DP363368.jpg",
+      "https://images.metmuseum.org/CRDImages/dp/original/DP363369.jpg",
+      "https://images.metmuseum.org/CRDImages/dp/original/DP363370.jpg",
+      "https://images.metmuseum.org/CRDImages/dp/original/DP363371.jpg",
+      "https://images.metmuseum.org/CRDImages/dp/original/DP363372.jpg",
+      "https://images.metmuseum.org/CRDImages/dp/original/DP363373.jpg",
+      "https://images.metmuseum.org/CRDImages/dp/original/DP363374.jpg",
+      "https://images.metmuseum.org/CRDImages/dp/original/DP363375.jpg",
+      "https://images.metmuseum.org/CRDImages/dp/original/DP363376.jpg",
+      "https://images.metmuseum.org/CRDImages/dp/original/DP363377.jpg",
+      "https://images.metmuseum.org/CRDImages/dp/original/DP363378.jpg",
+      "https://images.metmuseum.org/CRDImages/dp/original/DP363379.jpg",
+      "https://images.metmuseum.org/CRDImages/dp/original/DP363380.jpg",
+      "https://images.metmuseum.org/CRDImages/dp/original/DP363381.jpg",
+      "https://images.metmuseum.org/CRDImages/dp/original/DP363382.jpg",
+      "https://images.metmuseum.org/CRDImages/dp/original/DP363383.jpg",
+      "https://images.metmuseum.org/CRDImages/dp/original/DP363384.jpg",
+      "https://images.metmuseum.org/CRDImages/dp/original/DP363385.jpg",
+      "https://images.metmuseum.org/CRDImages/dp/original/DP363386.jpg",
+      "https://images.metmuseum.org/CRDImages/dp/original/DP363387.jpg",
+      "https://images.metmuseum.org/CRDImages/dp/original/DP363388.jpg",
+      "https://images.metmuseum.org/CRDImages/dp/original/DP363389.jpg",
+      "https://images.metmuseum.org/CRDImages/dp/original/DP363390.jpg",
+      "https://images.metmuseum.org/CRDImages/dp/original/DP363391.jpg",
+      "https://images.metmuseum.org/CRDImages/dp/original/DP363392.jpg",
+      "https://images.metmuseum.org/CRDImages/dp/original/DP363393.jpg",
+      "https://images.metmuseum.org/CRDImages/dp/original/DP363394.jpg",
+      "https://images.metmuseum.org/CRDImages/dp/original/DP363395.jpg",
+      "https://images.metmuseum.org/CRDImages/dp/original/DP363396.jpg"
+    ],
+    "constituents": [
+      {
+        "constituentID": 89456,
+        "role": "Publisher",
+        "name": "Johann Schönsperger the Younger",
+        "constituentULAN_URL": "",
+        "constituentWikidata_URL": "",
+        "gender": ""
+      }
+    ],
+    "department": "Drawings and Prints",
+    "objectName": "Books Prints Ornament & Architecture",
+    "title": "Ein new Modelbuch...",
+    "culture": "",
+    "period": "",
+    "dynasty": "",
+    "reign": "",
+    "portfolio": "",
+    "artistRole": "Publisher",
+    "artistPrefix": "",
+    "artistDisplayName": "Johann Schönsperger the Younger",
+    "artistDisplayBio": "German, active 1510–30",
+    "artistSuffix": "",
+    "artistAlphaSort": "Schönsperger, Johann the Younger",
+    "artistNationality": "German",
+    "artistBeginDate": "1490",
+    "artistEndDate": "1550",
+    "artistGender": "",
+    "artistWikidata_URL": "",
+    "artistULAN_URL": "",
+    "objectDate": "October 22, 1524",
+    "objectBeginDate": 1524,
+    "objectEndDate": 1524,
+    "medium": "Woodcut",
+    "dimensions": "7 5/16 x 5 3/8 in. (18.5 x 13.6 cm)",
+    "measurements": [
+      {
+        "elementName": "Other",
+        "elementDescription": null,
+        "elementMeasurements": {
+          "Height": 18.5,
+          "Width": 13.6
+        }
+      }
+    ],
+    "creditLine": "Gift of Herbert N. Straus, 1929",
+    "geographyType": "",
+    "city": "",
+    "state": "",
+    "county": "",
+    "country": "",
+    "region": "",
+    "subregion": "",
+    "locale": "",
+    "locus": "",
+    "excavation": "",
+    "river": "",
+    "classification": "Books",
+    "rightsAndReproduction": "",
+    "linkResource": "",
+    "metadataDate": "2025-03-06T04:54:30Z",
+    "repository": "Metropolitan Museum of Art, New York, NY",
+    "objectURL": "https://www.metmuseum.org/art/collection/search/354660",
+    "tags": [
+      {
+        "term": "Ornament",
+        "AAT_URL": "http://vocab.getty.edu/page/aat/300164595",
+        "Wikidata_URL": "https://www.wikidata.org/wiki/Q335261"
+      },
+      {
+        "term": "Looms",
+        "AAT_URL": "http://vocab.getty.edu/page/aat/300247546",
+        "Wikidata_URL": "https://www.wikidata.org/wiki/Q173056"
+      }
+    ],
+    "objectWikidata_URL": "",
+    "isTimelineWork": false,
+    "GalleryNumber": ""
+  },
+  "overview": {
+    "design_pages": 29,
+    "scanned_pages": 32
+  },
+  "references": [],
+  "provenance": [],
+  "exhibition_history": [],
+  "catalogue_raisonne": [],
+  "linked_records": [
+    {
+      "url": "https://archive.org/details/Schnsperger1524EinNewMET",
+      "role": "Met scan hosted at Internet Archive"
+    }
+  ]
+}
