@@ -1,6 +1,6 @@
 # Ein new Modelbuch (1524)
 
-The first-pass [TXT gallery](https://sjonabok.github.io/sjonabok-data-schoensperger1524/) contains one draft grid for each of the 29 design pages in Johann Schönsperger the Younger’s Met copy, accession 29.71. The scan also contains two front-matter pages and one scan-information page.
+The first-pass [TXT gallery](https://sjonabok.github.io/data-schoensperger1524/) contains one draft grid for each of the 29 design pages in Johann Schönsperger the Younger’s Met copy, accession 29.71. The scan also contains two front-matter pages and one scan-information page.
 
 These woodcuts show freehand designs. The digitiser sampled the printed outlines onto a chosen grid that is 120 cells wide. The grids preserve a page-level view and still need motif segmentation and visual review.
 
