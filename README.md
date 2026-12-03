@@ -4,7 +4,7 @@ The first-pass [TXT gallery](https://sjonabok.github.io/data-schoensperger1524/)
 
 These woodcuts show freehand designs. The digitiser sampled the printed outlines onto a chosen grid that is 120 cells wide. The grids preserve a page-level view and still need motif segmentation and visual review.
 
-The [exact scan](https://archive.org/details/Schnsperger1524EinNewMET) was read at its available native JPEG size through the Internet Archive page-download route. The [Sjónabók line-drawing reader](https://github.com/sjonabok/Sjonabok/tree/b4368ee4e7b0c33dd8102c4bd26c2a6f9b82f720/books/sources/drawing.py) ran with `--layout drawing --option fill=false --option cells=120 --option cover=0.25`.
+The [exact scan](https://archive.org/details/Schnsperger1524EinNewMET) was read at its available native JPEG size through the Internet Archive page-download route. The [Sjónabók line-drawing reader](https://github.com/sjonabok/digitiser/tree/b4368ee4e7b0c33dd8102c4bd26c2a6f9b82f720/books/sources/drawing.py) ran with `--layout drawing --option fill=false --option cells=120 --option cover=0.25`.
 
 - [Source page coverage and image rights](images/manifest.csv)
 - [Object catalogue](metadata/README.md)
